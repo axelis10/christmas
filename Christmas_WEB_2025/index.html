@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Christmas</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main id="pantallaInicial">
+    <h1 id="titulo">🎄 Christmas de Navidad 🎁</h1>
+
+    <p id="cartel">Haz clic en el regalo para abrirlo</p>
+
+    <button id="regaloBtn" aria-label="Abrir regalo">
+      <img id="regaloImg" src="imagenes/fondo_regalo.jpg" alt="Regalo" />
+    </button>
+  </main>
+
+  <section id="christmas" class="oculto" aria-hidden="true">
+    <div id="tarjeta">
+      <header id="tarjetaHeader">
+        <h2>✨ ¡Feliz Navidad! ✨</h2>
+        <button id="cerrarBtn" aria-label="Cerrar">✖</button>
+      </header>
+
+      <div id="contenidoTarjeta">
+        <div id="zonaSanta">
+          <img id="santa" src="imagenes/santa.png" alt="Papá Noel" />
+          <p class="ayuda">Haz clic en Papá Noel 🎅</p>
+        </div>
+
+        <div id="zonaMensaje">
+          <p id="felicitacion">
+            Que tu Navidad esté llena de paz, amor y alegría ❤️🎄
+          </p>
+
+          <input id="inputFelicitacion" type="text" placeholder="Escribe tu felicitación aquí..." />
+          <button id="btnActualizarFelicitacion">Actualizar</button>
+        </div>
+      </div>
+
+      <footer id="tarjetaFooter">
+        <button id="btnMusica">⏸️ Pausar música</button>
+      </footer>
+    </div>
+  </section>
+
+  <audio id="audioVillancico" src="audio/villancico.mp3" loop></audio>
+  <audio id="audioHoho" src="audio/hoho.mp3"></audio>
+</body>
+</html>
